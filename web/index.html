@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From naphtha to plastic: who still makes money?</title>
+<meta name="description" content="American plastic now lands in Europe for about the price of the gas Europe makes its own from. Twenty-four years of trade prices, from oil to polyethylene.">
+<link rel="stylesheet" href="css/site.css"><script defer src="js/model.js"></script><script defer src="js/page.js"></script></head>
+<body><header class="top"><div><b>From naphtha to plastic</b><a href="#tonne">What a tonne becomes</a><a href="#gap">The shrinking gap</a><a href="#yours">Your bottle</a><a href="#method">Method</a></div></header>
+<main>
+<h1 id="claim">Loading…</h1><p class="lede" id="lede"></p>
+<section class="card" aria-label="Prices of polyethylene and ethylene since 2012"><h3>Euros a tonne, month by month</h3><div id="line"></div><ul class="key short"><li style="--c:var(--base)">Plastic traded inside the EU</li><li style="--c:var(--acc)">American plastic, landed</li><li style="--c:var(--neg)">Ethylene inside the EU</li></ul></section>
+<p id="soWhat"></p>
+<h2 id="tonne">What a tonne becomes</h2><p id="tonneText"></p><div class="card" id="stacks"></div>
+<h2 id="gap">The gap that pays for the plant has halved</h2><p id="gapText"></p><div class="card"><h3>Left over per tonne of ethylene, in 2025 euros</h3><div id="gapc"></div><ul class="key short"><li style="--c:var(--acc)">From naphtha</li><li style="--c:var(--neg)">From American ethane, shipped to Europe</li></ul></div><p id="ethane"></p>
+<h2 id="origin">It is not only America</h2><p id="origText"></p><div class="card" id="orig"></div>
+<h2 id="yours">Your bottle</h2><div class="card"><div class="calc"><p style="margin:0"><label for="pick">Object</label><select id="pick"></select></p><p style="margin:0"><label for="g">Weight in grams</label><input id="g" type="number" min="1" max="100000" inputmode="decimal"></p></div><p style="margin:.6rem 0"><label for="step">Naphtha price change: <span id="stepv"></span></label><input id="step" type="range" min="-300" max="300" step="50" value="100"></p><p class="say" id="say" aria-live="polite"></p><p class="small">The listed weights are rough. Weigh your own if you can.</p></div>
+<h2 id="closed">Which plants are closing</h2><p id="closedText"></p><div class="card wrap"><table id="tb"><thead><tr><th>Cracker</th><th>Owner</th><th>Status</th></tr></thead><tbody></tbody></table></div>
+<h2 id="method">Method and limits</h2><div id="methodText"></div>
+<details><summary>Yearly figures as a table</summary><div class="card wrap tall"><table id="yt"><thead><tr><th>Year</th><th class="r">Naphtha</th><th class="r">Ethylene</th><th class="r">American plastic</th><th class="r">EU plastic</th><th class="r">Left over, naphtha</th><th class="r">Left over, ethane</th></tr></thead><tbody></tbody></table></div></details>
+<footer><p id="src"></p></footer>
+</main></body></html>
